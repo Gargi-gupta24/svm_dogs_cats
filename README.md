@@ -22,25 +22,7 @@ The project utilizes **OpenCV** for image processing, **NumPy** for data manipul
 * Scikit-Learn
 * Machine Learning
 * Support Vector Machine (SVM)
-* Computer Vision
-
-## 📂 Project Structure
-
-PRODIGY_ML_03/
-│
-├── dataset/
-│   ├── cats/
-│   └── dogs/
-│
-├── screenshots/
-│   ├── dataset_structure.png
-│   ├── image_loading_output.png
-│   ├── train_test_split.png
-│   └── final_prediction.png
-│
-├── svm_cats_dogs.py
-├── requirements.txt
-└── README.md
+* Computer Vision
 
 ## 📊 Results
 
