@@ -22,7 +22,8 @@ The project utilizes **OpenCV** for image processing, **NumPy** for data manipul
 * Scikit-Learn
 * Machine Learning
 * Support Vector Machine (SVM)
-* Computer Vision
+* Computer Vision
+
 
 ## 📊 Results
 
@@ -44,6 +45,13 @@ Through this project, I gained practical experience in:
 * Support Vector Machine implementation
 * Model evaluation and performance analysis
 * Computer Vision fundamentals
+
+## Libraries Used
+
+- pandas
+- numpy
+- matplotlib
+- sklearn.cluster.KMeans
 
 👩‍💻 Author
 
